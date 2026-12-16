@@ -1,0 +1,17 @@
+{
+  "comunidade": "Mutirão do Rio Limpo (fictício)",
+  "causas": [
+    {"id": "R1", "titulo": "Limpeza das margens", "area": "meio-ambiente", "turnos": [
+      {"id": "T1", "dia": "sab", "hora": "08:00", "duracao_h": 3, "vagas": 10},
+      {"id": "T2", "dia": "dom", "hora": "08:00", "duracao_h": 3, "vagas": 10}
+    ]},
+    {"id": "R2", "titulo": "Triagem do material coletado", "area": "reciclagem", "turnos": [
+      {"id": "T3", "dia": "sab", "hora": "13:00", "duracao_h": 2, "vagas": 6}
+    ]}
+  ],
+  "voluntarios": [
+    {"nome": "Igor (fictício)", "areas": ["meio-ambiente"], "dias": ["sab", "dom"], "horas_semana": 6},
+    {"nome": "Júlia (fictícia)", "areas": ["meio-ambiente", "reciclagem"], "dias": ["sab"], "horas_semana": 5},
+    {"nome": "Kaique (fictício)", "areas": ["reciclagem"], "dias": ["sab"], "horas_semana": 2}
+  ]
+}
